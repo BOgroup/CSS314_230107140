@@ -1,0 +1,244 @@
+{
+  "started": "2026-12-01T02:16:32+05:00",
+  "finished": "2026-12-01T02:16:42+05:00",
+  "name": "Omar Bazarbek",
+  "student_id": "230107140",
+  "lesson_date": "2026-12-11",
+  "hardware": {
+    "architecture": "arm64",
+    "kernel": "24.6.0",
+    "os": "Darwin",
+    "python": "3.12.0",
+    "raw": {
+      "machdep.cpu.brand_string": "Apple M3 Pro",
+      "hw.model": "Mac15,7",
+      "hw.machine": "arm64",
+      "hw.physicalcpu": "12",
+      "hw.logicalcpu": "12",
+      "hw.l1dcachesize": "65536",
+      "hw.l1icachesize": "131072",
+      "hw.l2cachesize": "4194304",
+      "hw.l3cachesize": "",
+      "hw.cachelinesize": "128",
+      "hw.cpufrequency": "",
+      "hw.cpufrequency_min": "",
+      "hw.cpufrequency_max": "",
+      "machdep.cpu.features": "",
+      "machdep.cpu.leaf7_features": "",
+      "machdep.cpu.extfeatures": "",
+      "hw.optional.neon": "1",
+      "hw.optional.arm.FEAT_ASIMD": "",
+      "hw.nperflevels": "2",
+      "hw.optional.arm64": "1",
+      "sysctl.proc_translated": "0",
+      "hw.perflevel0.name": "Performance",
+      "hw.perflevel0.physicalcpu": "6",
+      "hw.perflevel0.logicalcpu": "6",
+      "hw.perflevel0.l1dcachesize": "131072",
+      "hw.perflevel0.l1icachesize": "196608",
+      "hw.perflevel0.l2cachesize": "16777216",
+      "hw.perflevel0.l3cachesize": "",
+      "hw.perflevel0.cpusperl2": "6",
+      "hw.perflevel0.cpusperl3": "",
+      "hw.perflevel1.name": "Efficiency",
+      "hw.perflevel1.physicalcpu": "6",
+      "hw.perflevel1.logicalcpu": "6",
+      "hw.perflevel1.l1dcachesize": "65536",
+      "hw.perflevel1.l1icachesize": "131072",
+      "hw.perflevel1.l2cachesize": "4194304",
+      "hw.perflevel1.l3cachesize": "",
+      "hw.perflevel1.cpusperl2": "6",
+      "hw.perflevel1.cpusperl3": ""
+    },
+    "cpu": "Apple M3 Pro",
+    "os_version": "15.6.1",
+    "physical": 12,
+    "logical": 12,
+    "l1d": 65536,
+    "l1i": 131072,
+    "l2": 4194304,
+    "l3": null,
+    "nominal_hz": null,
+    "max_hz": null,
+    "levels": [
+      {
+        "name": "Performance",
+        "physicalcpu": "6",
+        "logicalcpu": "6",
+        "l1dcachesize": "131072",
+        "l1icachesize": "196608",
+        "l2cachesize": "16777216",
+        "l3cachesize": "",
+        "cpusperl2": "6",
+        "cpusperl3": ""
+      },
+      {
+        "name": "Efficiency",
+        "physicalcpu": "6",
+        "logicalcpu": "6",
+        "l1dcachesize": "65536",
+        "l1icachesize": "131072",
+        "l2cachesize": "4194304",
+        "l3cachesize": "",
+        "cpusperl2": "6",
+        "cpusperl3": ""
+      }
+    ],
+    "simd": "ARM NEON / Advanced SIMD"
+  },
+  "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+  "flags": "-std=c++17 -O2 -pthread",
+  "work": 29163068,
+  "checksum": "9771716999696801117",
+  "scaling": [
+    {
+      "n": 1,
+      "runs": [
+        1.46107825,
+        1.482612584,
+        1.455508416
+      ],
+      "avg": 1.46639975,
+      "speedup": 1.0,
+      "efficiency": 1.0
+    },
+    {
+      "n": 2,
+      "runs": [
+        0.737452125,
+        0.737977042,
+        0.744229916
+      ],
+      "avg": 0.739886361,
+      "speedup": 1.9819256406052332,
+      "efficiency": 0.9909628203026166
+    },
+    {
+      "n": 4,
+      "runs": [
+        0.402384875,
+        0.40298675,
+        0.406298458
+      ],
+      "avg": 0.40389002766666665,
+      "speedup": 3.630690657235613,
+      "efficiency": 0.9076726643089033
+    },
+    {
+      "n": 8,
+      "runs": [
+        0.241186334,
+        0.241922125,
+        0.247085875
+      ],
+      "avg": 0.24339811133333333,
+      "speedup": 6.024696502232787,
+      "efficiency": 0.7530870627790984
+    },
+    {
+      "n": 16,
+      "runs": [
+        0.194710958,
+        0.192582291,
+        0.196935166
+      ],
+      "avg": 0.194742805,
+      "speedup": 7.529930309877173,
+      "efficiency": 0.4706206443673233
+    },
+    {
+      "n": 32,
+      "runs": [
+        0.193513833,
+        0.195866709,
+        0.202530084
+      ],
+      "avg": 0.197303542,
+      "speedup": 7.432201850689532,
+      "efficiency": 0.23225630783404788
+    }
+  ],
+  "race": [
+    {
+      "run": 1,
+      "count": 1391882,
+      "error": 8608118,
+      "ms": 2.222167
+    },
+    {
+      "run": 2,
+      "count": 1520865,
+      "error": 8479135,
+      "ms": 2.251416
+    },
+    {
+      "run": 3,
+      "count": 1458746,
+      "error": 8541254,
+      "ms": 2.366667
+    },
+    {
+      "run": 4,
+      "count": 1365025,
+      "error": 8634975,
+      "ms": 2.185208
+    },
+    {
+      "run": 5,
+      "count": 1361723,
+      "error": 8638277,
+      "ms": 2.231708
+    },
+    {
+      "run": 6,
+      "count": 1341603,
+      "error": 8658397,
+      "ms": 2.235917
+    },
+    {
+      "run": 7,
+      "count": 1366604,
+      "error": 8633396,
+      "ms": 2.246583
+    },
+    {
+      "run": 8,
+      "count": 1582559,
+      "error": 8417441,
+      "ms": 2.4685
+    },
+    {
+      "run": 9,
+      "count": 1435617,
+      "error": 8564383,
+      "ms": 2.292667
+    },
+    {
+      "run": 10,
+      "count": 1395804,
+      "error": 8604196,
+      "ms": 2.259584
+    }
+  ],
+  "locked": [
+    {
+      "run": 1,
+      "count": 10000000,
+      "ms": 139.651208
+    },
+    {
+      "run": 2,
+      "count": 10000000,
+      "ms": 137.908
+    },
+    {
+      "run": 3,
+      "count": 10000000,
+      "ms": 138.514292
+    }
+  ],
+  "unlocked_avg_ms": 2.2760417,
+  "locked_avg_ms": 138.69116666666667,
+  "p": 0.9908804048827748,
+  "amdahl_valid": true
+}
