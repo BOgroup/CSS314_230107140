@@ -1,0 +1,3 @@
+*.class
+smoke-test/
+.DS_Store
