@@ -1,0 +1,6 @@
+.venv/
+build/
+quick_test/
+__pycache__/
+*.class
+.DS_Store

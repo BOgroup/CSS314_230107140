@@ -1,0 +1,80 @@
+Run 1: separate JVM invocation
+Fork 4 platform threads
+rank=1; JVM thread ID=21; name=rank-1
+rank=3; JVM thread ID=23; name=rank-3
+rank=0; JVM thread ID=20; name=rank-0
+rank=2; JVM thread ID=22; name=rank-2
+Joined all threads; serial continuation
+
+Run 2: separate JVM invocation
+Fork 4 platform threads
+rank=0; JVM thread ID=20; name=rank-0
+rank=3; JVM thread ID=23; name=rank-3
+rank=1; JVM thread ID=21; name=rank-1
+rank=2; JVM thread ID=22; name=rank-2
+Joined all threads; serial continuation
+
+Run 3: separate JVM invocation
+Fork 4 platform threads
+rank=3; JVM thread ID=23; name=rank-3
+rank=1; JVM thread ID=21; name=rank-1
+rank=0; JVM thread ID=20; name=rank-0
+rank=2; JVM thread ID=22; name=rank-2
+Joined all threads; serial continuation
+
+Run 4: separate JVM invocation
+Fork 4 platform threads
+rank=3; JVM thread ID=23; name=rank-3
+rank=0; JVM thread ID=20; name=rank-0
+rank=1; JVM thread ID=21; name=rank-1
+rank=2; JVM thread ID=22; name=rank-2
+Joined all threads; serial continuation
+
+Run 5: separate JVM invocation
+Fork 4 platform threads
+rank=2; JVM thread ID=22; name=rank-2
+rank=1; JVM thread ID=21; name=rank-1
+rank=3; JVM thread ID=23; name=rank-3
+rank=0; JVM thread ID=20; name=rank-0
+Joined all threads; serial continuation
+
+Run 6: separate JVM invocation
+Fork 4 platform threads
+rank=1; JVM thread ID=21; name=rank-1
+rank=0; JVM thread ID=20; name=rank-0
+rank=2; JVM thread ID=22; name=rank-2
+rank=3; JVM thread ID=23; name=rank-3
+Joined all threads; serial continuation
+
+Run 7: separate JVM invocation
+Fork 4 platform threads
+rank=0; JVM thread ID=20; name=rank-0
+rank=3; JVM thread ID=23; name=rank-3
+rank=1; JVM thread ID=21; name=rank-1
+rank=2; JVM thread ID=22; name=rank-2
+Joined all threads; serial continuation
+
+Run 8: separate JVM invocation
+Fork 4 platform threads
+rank=2; JVM thread ID=22; name=rank-2
+rank=1; JVM thread ID=21; name=rank-1
+rank=3; JVM thread ID=23; name=rank-3
+rank=0; JVM thread ID=20; name=rank-0
+Joined all threads; serial continuation
+
+Run 9: separate JVM invocation
+Fork 4 platform threads
+rank=3; JVM thread ID=23; name=rank-3
+rank=0; JVM thread ID=20; name=rank-0
+rank=2; JVM thread ID=22; name=rank-2
+rank=1; JVM thread ID=21; name=rank-1
+Joined all threads; serial continuation
+
+Run 10: separate JVM invocation
+Fork 4 platform threads
+rank=2; JVM thread ID=22; name=rank-2
+rank=0; JVM thread ID=20; name=rank-0
+rank=1; JVM thread ID=21; name=rank-1
+rank=3; JVM thread ID=23; name=rank-3
+Joined all threads; serial continuation
+
