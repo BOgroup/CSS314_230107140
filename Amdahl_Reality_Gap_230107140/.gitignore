@@ -1,0 +1,6 @@
+.venv/
+build/
+quick_results/
+__pycache__/
+*.tar.gz
+.DS_Store

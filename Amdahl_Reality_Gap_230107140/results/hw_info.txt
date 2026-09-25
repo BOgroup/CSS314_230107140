@@ -1,0 +1,11 @@
+hw.ncpu: 12
+hw.logicalcpu: 12
+hw.logicalcpu_max: 12
+hw.l1icachesize: 131072
+hw.l1dcachesize: 65536
+hw.l2cachesize: 4194304
+machdep.cpu.cores_per_package: 12
+machdep.cpu.core_count: 12
+machdep.cpu.logical_per_package: 12
+machdep.cpu.thread_count: 12
+machdep.cpu.brand_string: Apple M3 Pro
